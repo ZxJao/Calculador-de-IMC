@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculadora de IMC</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Calculadora de IMC</h1>
+    </header>
+    <section>
+      <div id="container">
+        <div>
+          <div class="campos">
+            <label for="peso"
+              >Peso em Kg:
+              <input
+                type="number"
+                id="peso"
+                placeholder="Digite seu peso"
+                min="0"
+                step="0.1"
+              />
+            </label>
+
+            <label for="altura"
+              >Altura em metros:
+              <input
+                type="number"
+                id="altura"
+                placeholder="Digite sua altura"
+                min="0"
+                step="0.1"
+            /></label>
+
+            <label for="resultado"
+              >Resultado:
+              <input
+                type="text"
+                id="resultado"
+                placeholder="resultado"
+                readonly
+            /></label>
+            <label for="situacao">Situação: <input type="text" id="situacao" placeholder="Situação" readonly/></label>
+          </div>
+
+          
+
+          <div class="botoes">
+            <button id="calcular">Calcular IMC</button>
+            <button id="limpar">Limpar</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer> &copy;Joao Pedro</footer>
+    <script src="script.js"></script>
+  </body>
+</html>
